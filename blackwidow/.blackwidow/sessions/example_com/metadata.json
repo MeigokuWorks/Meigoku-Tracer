@@ -1,0 +1,10 @@
+{
+  "domain": "example.com",
+  "created": "2025-08-01T18:21:38.752583",
+  "scans": {
+    "subdomains": {
+      "last_run": "2025-08-01T18:21:38.752438",
+      "status": "completed"
+    }
+  }
+}

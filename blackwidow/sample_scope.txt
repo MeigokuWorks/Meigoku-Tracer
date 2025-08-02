@@ -1,0 +1,16 @@
+# Sample scope file for BlackWidow
+# Lines starting with # are comments
+# Lines starting with ! are exclusions
+
+# Allowed domains
+*.example.com
+https://api.example.com
+https://admin.example.com
+
+# Excluded domains
+!staging.example.com
+!dev.example.com
+
+# IP addresses
+192.168.1.1
+10.0.0.1 
